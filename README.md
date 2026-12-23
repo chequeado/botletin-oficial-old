@@ -20,7 +20,6 @@ Presentación: [link](https://docs.google.com/presentation/d/1YMQgE1UciiV4g_Brmh
 <h5>Créditos proyecto Boletín AM</h5>
 <p>Juan Pasutti</p>
 <ul>
-  <li>Email: <a href="mailto:juanpasutti@gmail.com">juanpasutti@gmail.com</a></li>
   <li>GitHub: <a href="https://github.com/drkrillo">https://github.com/drkrillo</a></li>
   <li>X: <a href="https://x.com/drkrillo_">https://x.com/drkrillo_</a></li>
 </ul>
