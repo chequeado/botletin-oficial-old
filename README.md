@@ -11,18 +11,28 @@ Presentación: [link](https://docs.google.com/presentation/d/1YMQgE1UciiV4g_Brmh
 <br>
 <hr>
 <h4>Créditos</h4>
-<p>Con el aporte del equipo colaborativo conformado en la Hackatón Media Party 2024</p>
+<p>Este proyecto fue construido utilizando como base el proyecto <a href="https://github.com/drkrillo/boletin-am">Boletín AM</a> de Juan Pasutti. Durante la Hackatón Media Party 2024, el proyecto fue complementado con un sistema de modelado y persistencia de datos, una interfaz de API para acceso y procesamiento de información en tiempo real y una nueva lógica de procesamiento de NLP para la detección de bajas y altas de cargos oficiales.</p>
 
+<h5>Créditos proyecto Boletín AM</h5>
+<p>Juan Pasutti</p>
 <ul>
-  <li>Sebastian Juara - Categorización y análisis de contenido</li>  
+  <li>Email: <a href="mailto:juanpasutti@gmail.com">juanpasutti@gmail.com</a></li>
+  <li>GitHub: <a href="https://github.com/drkrillo">https://github.com/drkrillo</a></li>
+  <li>X: <a href="https://x.com/drkrillo_">https://x.com/drkrillo_</a></li>
+</ul>
+
+<h5>Créditos equipo Hackatón Media Party 2024</h5>
+<p>Con el aporte del equipo colaborativo conformado en la Hackatón Media Party 2024:</p>
+<ul>
+  <li>Sebastian Juara - Categorización y análisis de contenido</li>
   <li>Juan Montalvo Bressi - Telegram Bot</li>
   <li>Tomás Guarna - Analista de Producto</li>
-  <li>Ayelén Alvarez - Estrategia de Producto </li>
+  <li>Ayelén Alvarez - Estrategia de Producto</li>
   <li>Ignacio Ferreiro - Coordinación de Producto</li>
   <li>Joaquin Saralegui - Desarrollador</li>
   <li>Karen De la Hoz - Prompt engineer</li>
   <li>Julian Pierri - Prompt engineer</li>
-  <li>Roxana Gonzalez - QA & Análisis de datos</li>
+  <li>Roxana Gonzalez - QA &amp; Análisis de datos</li>
   <li>Dolores Pujol - Coordinadora de equipo</li>
   <li>Ayelen Enriquez - Periodista</li>
 </ul>
