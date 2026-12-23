@@ -1,3 +1,7 @@
+# 🤖 Botletín Oficial Chequeado
+
+Sistema basado en IA para la estructuración y categorización de resoluciones del Boletín Oficial de la República Argentina.
+
 <h1>Botletín Oficial Chequeado</h1>
 
 El Botelín Oficial de la República Argentina guarda información clave para el seguimiento del Poder Ejecutivo y Legistativo de la Nación. Para maximizar la transparencia y la participación pública proponemos el desarrollo de un sistema basado en IA para la estructuración y categorización de todas las resoluciones del Boletín Oficial y a partir de estos datos estructurados,la posibilidad de desarrollar múltiples servicios de alertas, mensajería, chat y paneles.
@@ -37,11 +41,22 @@ Presentación: [link](https://docs.google.com/presentation/d/1YMQgE1UciiV4g_Brmh
   <li>Ayelen Enriquez - Periodista</li>
 </ul>
 
+## Arquitectura
 
+*Sin información disponible.*
 
+## Configuración
 
+*Sin información disponible.*
 
+## Instalación y deploy
 
+*Sin information disponible.*
 
+## Uso
 
+*Sin información disponible.*
 
+---
+
+Ver [CHANGELOG.md](./CHANGELOG.md) para el historial de cambios.
